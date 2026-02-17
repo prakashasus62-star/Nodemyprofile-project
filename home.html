@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(to right,#141e30,#243b55);
+      color: white;
+      text-align: center;
+    }
+
+    nav {
+      padding: 20px;
+      background: black;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: cyan; }
+
+    .hero {
+      padding: 150px 20px;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: cyan;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    button:hover { background: white; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+  <h1>Hi, I'm Prakash 👋</h1>
+  <p>Frontend Developer</p>
+  <button onclick="openPortfolio()">View Portfolio</button>
+</div>
+
+<script>
+  function openPortfolio(){
+    window.open("https://prakashweb.framer.website/");
+  }
+</script>
+
+</body>
+</html>
